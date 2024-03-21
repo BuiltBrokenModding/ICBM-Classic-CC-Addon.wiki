@@ -1,1 +1,0 @@
-Method to provide access to the radar's detected entity data set.
